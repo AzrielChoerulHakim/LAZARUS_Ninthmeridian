@@ -42,19 +42,33 @@
     "spec": "MOBILE_VISUAL_QA.md"
   },
   "qa": {
-    "environment": "Source-only; visual review pending",
+    "environment": "Source-only palette update; browser visual review pending",
     "checks": [
+      {
+        "id": "contrast",
+        "status": "pass",
+        "notes": "Calculated selected text/background pairs: ink on periwinkle 9.41:1; muted on periwinkle 5.77:1; ultramarine on periwinkle 6.83:1; muted on surface 7.99:1; ink on tangerine 7.72:1; white on ink 16.29:1"
+      },
       {
         "id": "js-syntax",
         "status": "pass"
       },
       {
-        "id": "anchors",
-        "status": "pass"
+        "id": "rendered-visual",
+        "status": "not-tested"
       }
     ],
     "independentReview": {
       "status": "not-tested"
     }
-  }
+  },
+  "decisions": [
+    {
+      "description": "Remove cream as dominant or supporting UI color; use periwinkle, ice-lilac, indigo, ultramarine and tangerine. Preserve the portrait-led layout.",
+      "evidenceIds": [
+        "F1"
+      ],
+      "tradeoff": "Cool saturated fields make monochrome portraits prominent; no cream mats."
+    }
+  ]
 }

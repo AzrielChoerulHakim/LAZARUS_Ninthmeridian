@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#2d4bff">
+  <meta name="theme-color" content="#B8C2FA">
   <meta name="description" content="Ninth Meridian — a reconstructed portfolio website demo using open-license portrait photography.">
   <title>Ninth Meridian — Portfolio reconstruction</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,14 +12,15 @@
   <style>
     :root{
       color-scheme:light;
-      --paper:#f6f3ea;
-      --ink:#161b2d;
-      --blue:#2d4bff;
-      --red:#ff664f;
-      --lime:#def651;
-      --line:#cdc6b8;
-      --muted:#5f667b;
-      --shadow:0 22px 48px rgba(22,27,45,.09);
+      --paper:#B8C2FA;
+      --surface:#DFE5FF;
+      --ink:#171B49;
+      --blue:#282593;
+      --red:#A51F3D;
+      --accent:#FF986C;
+      --line:#929FDB;
+      --muted:#343E77;
+      --shadow:0 22px 48px rgba(23,27,73,.11);
       --display:'Bricolage Grotesque', system-ui, sans-serif;
       --serif:'Spectral', Georgia, serif;
       --gutter:clamp(1rem, 4vw, 3rem);
@@ -29,30 +30,30 @@
     html{scroll-behavior:smooth;scroll-padding-top:7rem}
     body{
       margin:0;
-      background:linear-gradient(180deg,var(--paper) 0%,#fbfaf6 36%,var(--paper) 100%);
+      background:var(--paper);
       color:var(--ink);
       font:16px/1.55 var(--display);
     }
     img{display:block;max-width:100%}
     a{color:inherit;text-decoration-thickness:.08em;text-underline-offset:.18em}
     a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
-    .skip{position:absolute;left:1rem;top:-5rem;padding:.8rem 1rem;background:var(--lime);z-index:30}
+    .skip{position:absolute;left:1rem;top:-5rem;padding:.8rem 1rem;background:var(--accent);z-index:30}
     .skip:focus{top:1rem}
-    .top{position:sticky;top:0;z-index:20;background:rgba(246,243,234,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(205,198,184,.85)}
+    .top{position:sticky;top:0;z-index:20;background:#B8C2FA;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
     .top-inner{max-width:var(--content);margin:auto;padding:.8rem var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}
     .brand{display:flex;align-items:center;gap:.7rem;font:700 1rem/1 var(--display);text-decoration:none;letter-spacing:-.02em}
     .brand-mark{inline-size:2.3rem;block-size:2.3rem;border-radius:999px;display:grid;place-items:center;background:var(--ink);color:white;font-weight:800}
     .top nav{display:flex;gap:1rem 1.6rem;flex-wrap:wrap}
     .top nav a{font-size:.92rem;text-decoration:none}
-    .top nav a[aria-current="location"]{color:var(--blue)}
+    .top nav a[aria-current="location"]{color:var(--blue);text-decoration:underline}
     .page{max-width:var(--content);margin:auto;padding-inline:var(--gutter)}
     .hero{padding:clamp(1.2rem,3vw,2rem) 0 clamp(2.8rem,7vw,5rem);display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(1.2rem,4vw,3.5rem);align-items:end}
     .hero-media{position:relative;min-width:0}
-    .hero-frame{position:relative;border:1px solid var(--line);background:#ebe7da;padding:clamp(.65rem,1.6vw,.95rem);box-shadow:var(--shadow)}
-    .hero-photo{aspect-ratio:4/5;object-fit:cover;object-position:center 24%;width:100%;background:#d8d2c6}
-    .photo-chip{position:absolute;right:1rem;bottom:1rem;background:var(--lime);color:var(--ink);padding:.35rem .55rem;font-size:.78rem;font-weight:600;max-width:16ch;line-height:1.2}
-    .mini-stack{position:absolute;left:clamp(-.3rem,-1vw,-.8rem);bottom:clamp(-1.2rem,-2vw,-1.8rem);display:grid;grid-template-columns:130px 96px;gap:.8rem;align-items:end}
-    .mini-card,.swatch-card{background:white;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .hero-frame{position:relative;border:1px solid var(--line);background:#8D9FE8;padding:clamp(.65rem,1.6vw,.95rem);box-shadow:var(--shadow)}
+    .hero-photo{aspect-ratio:4/5;object-fit:cover;object-position:center 24%;width:100%;background:#8D9FE8}
+    .photo-chip{position:absolute;right:1rem;bottom:1rem;background:var(--accent);color:var(--ink);padding:.35rem .55rem;font-size:.78rem;font-weight:600;max-width:16ch;line-height:1.2}
+     .mini-stack{position:absolute;left:clamp(-.3rem,-1vw,-.8rem);bottom:clamp(-1.2rem,-2vw,-1.8rem);display:grid;grid-template-columns:130px 96px;gap:.8rem;align-items:end}
+    .mini-card,.swatch-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
     .mini-card img{aspect-ratio:3/4;object-fit:cover;object-position:center 12%}
     .mini-card p,.swatch-card p{margin:0;padding:.55rem .6rem;font-size:.77rem;line-height:1.35}
     .swatch-card{padding:.7rem}
@@ -71,45 +72,45 @@
     .note-row{display:flex;gap:1rem 1.5rem;flex-wrap:wrap;margin-top:1.5rem;color:var(--muted);font-size:.9rem}
     .ledger{display:grid;grid-template-columns:minmax(290px,.44fr) minmax(0,.56fr);gap:clamp(1.25rem,4vw,4rem);align-items:start;padding-bottom:clamp(3rem,8vw,6rem)}
     .rail{position:sticky;top:5.8rem;align-self:start;max-height:calc(100dvh - 7rem);overflow-y:auto}
-    .rail-card{border:1px solid var(--line);background:white;box-shadow:var(--shadow)}
+    .rail-card{border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
     .rail-card img{aspect-ratio:1.08/1;object-fit:cover;object-position:center 18%}
     .rail-copy{padding:1rem 1rem 1.05rem}
     .rail-copy p{margin:0;font-size:.94rem;line-height:1.5}
     .rail-copy p + p{margin-top:.65rem;color:var(--muted)}
-    .section-nav{margin-top:1rem;border:1px solid var(--line);background:rgba(255,255,255,.7)}
+    .section-nav{margin-top:1rem;border:1px solid var(--line);background:var(--surface)}
     .section-nav ul{list-style:none;margin:0;padding:0}
     .section-nav li+li{border-top:1px solid var(--line)}
     .section-nav a{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 1rem;text-decoration:none;font-size:.93rem}
     .section-nav a span{color:var(--muted)}
-    .section-nav a[aria-current="location"]{background:var(--lime)}
+    .section-nav a[aria-current="location"]{background:var(--accent);color:var(--ink)}.section-nav a[aria-current="location"] span{color:var(--ink)}
     .section{padding:0 0 clamp(2.6rem,6vw,4.6rem);border-top:1px solid var(--line)}
     .section:first-child{border-top:0}
     .section-head{padding:1.05rem 0 1.4rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem 2rem;align-items:end}
     .section-head h2{margin:0;font:800 clamp(2.35rem,4.4vw,4.3rem)/.93 var(--display);letter-spacing:-.04em}
     .section-head p{margin:0;max-width:28ch;color:var(--muted)}
     .work-grid{display:grid;gap:1rem}
-    .work-card{display:grid;grid-template-columns:auto 1fr;gap:1rem 1.2rem;padding:1.05rem;border:1px solid var(--line);background:white}
+    .work-card{display:grid;grid-template-columns:auto 1fr;gap:1rem 1.2rem;padding:1.05rem;border:1px solid var(--line);background:var(--surface)}
     .work-no{font:800 clamp(1.9rem,3.2vw,2.8rem)/1 var(--display);color:var(--blue)}
     .work-card h3{margin:.05rem 0 .35rem;font:700 clamp(1.3rem,2vw,1.7rem)/1 var(--display);letter-spacing:-.025em}
     .work-card p{margin:.3rem 0 0;color:var(--muted)}
     .meta{display:flex;gap:.6rem 1.2rem;flex-wrap:wrap;margin-top:.75rem;font-size:.85rem}
     .meta span{padding-top:.55rem;border-top:1px solid var(--line)}
     .practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-    .practice-card{padding:1.05rem;border:1px solid var(--line);background:linear-gradient(180deg,#fff 0%,#f8f5ec 100%)}
+    .practice-card{padding:1.05rem;border:1px solid var(--line);background:var(--surface)}
     .practice-card h3{margin:0 0 .45rem;font:700 1.12rem/1 var(--display)}
     .practice-card p{margin:0;color:var(--muted)}
     .notes-list{display:grid;gap:1rem}
-    .note-card{padding:1rem 1.05rem 1.1rem;border-left:4px solid var(--red);background:white;box-shadow:var(--shadow)}
+    .note-card{padding:1rem 1.05rem 1.1rem;border-left:4px solid var(--red);background:var(--surface);box-shadow:var(--shadow)}
     .note-card h3{margin:0;font:700 1.08rem/1.2 var(--display)}
     .note-card p{margin:.55rem 0 0;color:var(--muted)}
     .about-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:1rem 1.3rem;align-items:start}
     .about-grid p{margin:0 0 .95rem}
     .about-grid p:last-child{margin-bottom:0}
     .about-media{display:grid;gap:.8rem}
-    .about-media figure{margin:0;border:1px solid var(--line);background:white;box-shadow:var(--shadow)}
+    .about-media figure{margin:0;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
     .about-media img{aspect-ratio:1.2/1;object-fit:cover;object-position:center 32%}
     .about-media figcaption{padding:.65rem .8rem;font-size:.82rem;color:var(--muted)}
-    .disclosure{margin-top:1.4rem;padding:1rem;border:1px dashed var(--line);background:#fff;font-size:.92rem}
+    .disclosure{margin-top:1.4rem;padding:1rem;border:1px dashed var(--line);background:var(--surface);font-size:.92rem}
     .footer{border-top:1px solid var(--line);padding:1rem 0 2rem;color:var(--muted);font-size:.9rem}
     .footer-inner{max-width:var(--content);margin:auto;padding-inline:var(--gutter);display:flex;gap:1rem 2rem;justify-content:space-between;flex-wrap:wrap}
     @media (max-width:1080px){.hero{grid-template-columns:1fr}.hero h1{max-width:11ch}.ledger{grid-template-columns:1fr}.rail{position:static;max-height:none;overflow:visible}.practice-grid,.about-grid{grid-template-columns:1fr}}
@@ -143,8 +144,8 @@
             <p>Secondary crop from the same photo set.</p>
           </div>
           <div class="swatch-card">
-            <div class="swatches"><span style="background:#2d4bff"></span><span style="background:#ff664f"></span><span style="background:#def651"></span></div>
-            <p>Cobalt, signal red, and citrus used to break away from the usual portfolio palette.</p>
+            <div class="swatches"><span style="background:#282593"></span><span style="background:#A51F3D"></span><span style="background:#FF986C"></span></div>
+            <p>Ultramarine, cherry red and tangerine.</p>
           </div>
         </div>
       </div>

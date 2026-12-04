@@ -20,3 +20,7 @@ This build uses portraits of Sheila Rizzo photographed by Wendelin Jacober and d
 See `ASSET_CREDITS.md` for links and license notes.
 
 The fictional persona is not the pictured model. Project descriptions are concept placeholders, not completed commissions. Remote photo loading and browser visual QA remain unverified.
+
+
+## Palette correction — 2026-12-04
+User rejects recurring cream backgrounds. Ninth Meridian uses saturated periwinkle #B8C2FA, ice-lilac #DFE5FF, indigo ink #171B49, ultramarine #282593, cherry #A51F3D and tangerine #FF986C. All prior cream gradients, beige photo mats and yellow-green accents were replaced. Portrait photography and layout are retained. No universal studio palette: choose a distinct background for each project.
