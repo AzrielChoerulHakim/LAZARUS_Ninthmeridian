@@ -1,0 +1,5 @@
+# Type specification
+
+Reading task: identify the concept, scan three chapter names, read short observations while viewing the plate. Compare the three same-copy monochrome specimens in `type-specimens.html`: A continuous serif essay (slow scan), B asymmetric atlas (selected; distinct title and marginal reading), C monospaced catalogue (too technical for fiction). Specimens are authored but not visually reviewed in a browser.
+
+Display: Arial/Helvetica/sans-serif 400, fluid 3.15–9.2rem, line-height .89 on masthead, -.083em tracking; naturally wraps. On narrow screens tracking relaxed; 320px has fixed 3.25rem masthead. Chapter title: 2.4–5.5rem, line-height 1. Body: Georgia/Times New Roman/serif, 1.06–1.15rem, 1.55–1.65 line-height, measure 35–42ch. Navigation/captions: system sans, .82–1rem, 44px minimum for main anchors. Roman numerals mark actual chapters only. English Latin punctuation. No font binaries redistributed; platform-installed fonts and standard fallbacks only. Missing-font, zoom and spacing tests pending.

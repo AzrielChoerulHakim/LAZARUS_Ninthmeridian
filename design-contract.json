@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Ninth Meridian",
+    "audience": "Portfolio visitors assessing Lazarus Dev's editorial web design and motion craft",
+    "primaryTask": "Experience and compare three fictional night-sky studies",
+    "thesis": "A field journal turns a fictional desert observatory into a visual sequence where the same viewing surface changes from dusk to night to dawn."
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "User requests Ninth Meridian as a showcase example like Halfmile, with Lazarus Design OS, distinct palette, voice and scrolling.",
+      "source": "User brief, 2026-12-04",
+      "status": "verified"
+    },
+    {
+      "id": "F2",
+      "claim": "Provided standalone is a fictional desert observatory retreat with a night log and cinematic stages.",
+      "source": "Ninth-Meridian-Standalone.html, description and section content",
+      "status": "verified"
+    },
+    {
+      "id": "F3",
+      "claim": "No real artist, observatory, commissioned artwork or client credentials supplied.",
+      "source": "User brief and concept file; absence in supplied materials",
+      "status": "verified"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "A",
+      "name": "Illustrated field journal",
+      "contentOrder": [
+        "Masthead",
+        "Chapter index",
+        "Three sequential sky studies",
+        "Concept note"
+      ],
+      "readingGrammar": "Asymmetric atlas masthead; broad landscape plate and serif notes in a reading column",
+      "media": "Original programmatic dusk/night/dawn plates",
+      "interaction": "Sticky evidence exchange with native anchors",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "Desktop image area must fit; static mobile alternate"
+    },
+    {
+      "id": "B",
+      "name": "Observatory architectural dossier",
+      "contentOrder": [
+        "Site plan",
+        "Exterior",
+        "Interior",
+        "Design rationale"
+      ],
+      "readingGrammar": "Plan-led technical captions and measured headings",
+      "media": "Architectural diagrams",
+      "interaction": "Click through plan annotations",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "No verified architectural plans supplied"
+    },
+    {
+      "id": "C",
+      "name": "Night-sky exhibition",
+      "contentOrder": [
+        "Full-screen print",
+        "Print sequence",
+        "Wall text"
+      ],
+      "readingGrammar": "Large quiet image captions with small exhibition title",
+      "media": "Large framed prints",
+      "interaction": "Normal-flow exhibition",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "Print-only presentation weakens narrative and initial orientation"
+    },
+    {
+      "id": "D",
+      "name": "Celestial catalogue",
+      "contentOrder": [
+        "Object index",
+        "Object descriptions",
+        "Method"
+      ],
+      "readingGrammar": "Tabular typography and aligned object names",
+      "media": "Constellation diagrams",
+      "interaction": "Filter catalogue",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "No verified astronomical measurements or objects"
+    },
+    {
+      "id": "E",
+      "name": "Travel essay",
+      "contentOrder": [
+        "Arrival",
+        "Landscape",
+        "Night",
+        "Departure"
+      ],
+      "readingGrammar": "Long continuous serif prose with occasional photos",
+      "media": "Travel imagery",
+      "interaction": "Linear reading",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "No real journey or photographer to attribute"
+    },
+    {
+      "id": "F",
+      "name": "Pocket accordion atlas",
+      "contentOrder": [
+        "Cover",
+        "Fold-out map",
+        "Observation notes",
+        "Colophon"
+      ],
+      "readingGrammar": "Compact map labels and narrow columns",
+      "media": "Fold-out topographic illustration",
+      "interaction": "Native expandable detail",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "Map could imply a real place and add mobile interaction friction"
+    },
+    {
+      "id": "G",
+      "name": "Portfolio contact sheet",
+      "contentOrder": [
+        "Thumbnail grid",
+        "Individual plates",
+        "Concept"
+      ],
+      "readingGrammar": "Small index titles with terse descriptions",
+      "media": "Thumbnail-led artwork",
+      "interaction": "Anchor jump to plate",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "Comparable to Halfmile gallery but loses the experience of changing light"
+    }
+  ],
+  "selection": {
+    "conceptId": "A",
+    "reason": "Retains the observatory and time sequence without pretending to sell a real retreat; illustrations and notes are the actual showcase."
+  },
+  "signature": {
+    "description": "One fixed landscape plate changes with the active field note: dusk, night, dawn; the narrative is readable in ordinary document flow.",
+    "evidenceIds": [
+      "F1",
+      "F2"
+    ],
+    "benefit": "See the differences between stages of the same imaginary night while reading.",
+    "fallback": "Each chapter includes its own static illustration and description, with native anchor links."
+  },
+  "decisions": [
+    {
+      "description": "Use mineral yellow, muted violet, limestone and aubergine rather than the reference navy/coral or Halfmile red/black.",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "Quiet, restrained contrast instead of saturated technological effects."
+    },
+    {
+      "description": "Replace retreat rates and booking with three original vector landscapes and a transparent concept note.",
+      "evidenceIds": [
+        "F1",
+        "F3"
+      ],
+      "tradeoff": "No commercial functionality or personal biography."
+    },
+    {
+      "description": "Use one scroll-linked evidence exchange rather than pinned full-screen stages.",
+      "evidenceIds": [
+        "F1",
+        "F2"
+      ],
+      "tradeoff": "Small screens use normal document flow."
+    }
+  ],
+  "avoid": [
+    "booking simulations",
+    "invented artist biography",
+    "generic glass cards",
+    "arbitrary section serials",
+    "scroll capture",
+    "fake astronomy",
+    "blank reveal states"
+  ],
+  "comparison": {
+    "projects": [
+      "LAZARUS_Halfmile",
+      "Ninth-Meridian-Standalone.html"
+    ],
+    "note": "Halfmile is a fictional urban photography gallery with chapter index sync. Ninth Meridian is a temporal field journal with a single changing landscape plate. The supplied retreat prototype uses four pinned scenes and accommodation rates; those are not retained."
+  },
+  "typography": {
+    "spec": "TYPE_SPEC.md",
+    "contentSource": "English concept copy in index.html",
+    "specimens": [
+      {
+        "id": "A",
+        "path": "type-specimens.html",
+        "content": "Ninth Meridian. The hours of darkness. Three studies of a single night at an imaginary observatory, from the last light to the first. The long dark."
+      },
+      {
+        "id": "B",
+        "path": "type-specimens.html",
+        "content": "Ninth Meridian. The hours of darkness. Three studies of a single night at an imaginary observatory, from the last light to the first. The long dark."
+      },
+      {
+        "id": "C",
+        "path": "type-specimens.html",
+        "content": "Ninth Meridian. The hours of darkness. Three studies of a single night at an imaginary observatory, from the last light to the first. The long dark."
+      }
+    ],
+    "chosenId": "B",
+    "reason": "The atlas arrangement gives the name a strong scan path while the smaller serif subtitle and side note establish a separate reading rhythm.",
+    "fontRights": "Arial and Georgia via installed system fonts only; no font binaries distributed or remote fonts requested.",
+    "fallback": "Helvetica/sans-serif and Times New Roman/serif"
+  },
+  "voice": {
+    "spec": "TONE_OF_VOICE.md",
+    "language": "en",
+    "tone": "editorial-intellectual",
+    "audience": "Design portfolio visitors",
+    "pronouns": "Neutral third person and descriptive observation; no fabricated first-person quotations",
+    "rationale": "Observational language describes what is actually visible in each fictional study.",
+    "source": "User showcase brief and fictional observatory concept",
+    "evidenceIds": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "preferred": [
+      "ridge",
+      "light",
+      "horizon",
+      "study",
+      "illustration"
+    ],
+    "avoid": [
+      "transformative escape",
+      "world-class",
+      "book your stay",
+      "verified sky map"
+    ],
+    "samples": [
+      {
+        "role": "opening",
+        "text": "The hours of darkness."
+      },
+      {
+        "role": "evidence",
+        "text": "Three studies of a single night at an imaginary observatory, from the last light to the first."
+      },
+      {
+        "role": "action",
+        "text": "The journal"
+      }
+    ],
+    "approval": "editorial-draft"
+  },
+  "mobile": {
+    "spec": "MOBILE_VISUAL_QA.md",
+    "readingOrder": "Header → opening → chapter navigation → each illustration, caption, title and paragraph → about → footer.",
+    "illustrationPolicy": "Full aspect-ratio illustrations, no critical focal cropping; captions outside art; no fixed text overlays.",
+    "motionFallback": "Normal-flow illustrations and native links for narrow or short screens, reduced motion and no JS.",
+    "riskAreas": [
+      "Masthead wrap at 320",
+      "Navigation at 320/390",
+      "Sticky plate height on wide short screens",
+      "Caption wrapping and fallback fonts"
+    ],
+    "sections": [
+      "opening",
+      "journal",
+      "dusk",
+      "night",
+      "dawn",
+      "about"
+    ]
+  },
+  "qa": {
+    "commit": "",
+    "environment": "Source inspection only; browser screenshots and exact release gate not yet executed.",
+    "screenshots": [],
+    "mobileInspections": [],
+    "checks": [
+      {
+        "id": "keyboard",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "focus",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "touch",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "reduced-motion",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "core-actions",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "text-resize-200",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "reflow-320",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "text-spacing",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "contrast",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "font-fallback",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "content-stress",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "loading-empty-error",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "mobile-visual-overlap",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "mobile-navigation-fit",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "mobile-motion-stability",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      },
+      {
+        "id": "voice-claims",
+        "status": "not-tested",
+        "notes": "Browser release review pending."
+      }
+    ],
+    "reviews": [
+      {
+        "id": "identity-swap",
+        "status": "not-tested",
+        "notes": "Rendered review pending."
+      },
+      {
+        "id": "structural-skeleton",
+        "status": "not-tested",
+        "notes": "Rendered review pending."
+      },
+      {
+        "id": "decision-rationale",
+        "status": "not-tested",
+        "notes": "Rendered review pending."
+      },
+      {
+        "id": "voice-consistency",
+        "status": "not-tested",
+        "notes": "Rendered review pending."
+      },
+      {
+        "id": "mobile-art-direction",
+        "status": "not-tested",
+        "notes": "Rendered review pending."
+      }
+    ],
+    "independentReview": {
+      "status": "not-tested",
+      "notes": "No independent reviewer."
+    }
+  }
+}

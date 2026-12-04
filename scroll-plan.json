@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Ninth Meridian",
+    "audience": "Portfolio visitors",
+    "readerJobs": [
+      "compare-artifacts",
+      "understand-process"
+    ],
+    "constraints": "No fake astronomy, native scroll, no third-party scripts",
+    "baseline": "semantic-document"
+  },
+  "evidence": [
+    {
+      "id": "F2",
+      "tag": "verified-sections",
+      "source": "Three named night study sections in index.html"
+    },
+    {
+      "id": "F4",
+      "tag": "verified-evidence",
+      "source": "Three original illustrative plates committed in index.html; not factual sky evidence"
+    }
+  ],
+  "selections": [
+    {
+      "systemId": "sticky-evidence-exchange",
+      "role": "dominant",
+      "evidenceIds": [
+        "F2",
+        "F4"
+      ],
+      "reason": "Changes the plate while the visitor reads successive notes on changing light.",
+      "fallback": "Static art in each chapter with native links, all text visible."
+    }
+  ],
+  "rejected": [
+    {
+      "systemId": "aperture-mask-reveal",
+      "reason": "No real concealed evidence and already used by original prototype"
+    },
+    {
+      "systemId": "horizontal-editorial-gallery",
+      "reason": "The chronology should read vertically without additional gestures"
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Source only; rendered review pending",
+    "checks": []
+  }
+}

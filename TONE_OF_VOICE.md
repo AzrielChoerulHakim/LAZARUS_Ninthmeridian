@@ -1,0 +1,3 @@
+# Voice
+
+Editorial proposal in English; restrained observation grounded in illustrated details. Neutral third person, no fake quotations or first-person credentials. Describe land and light rather than promising transformation. Opening: The hours of darkness. Evidence: Three studies of a single night at an imaginary observatory, from the last light to the first. Action: The journal. Explicit concept disclosure; no claims of real astronomy, accommodation, authorship biography or client endorsement.
