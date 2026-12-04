@@ -1,3 +1,3 @@
-# Typography
+# Type specification
 
-Selected: B optical instrument, comparing A serif editorial and C monospaced archive with identical text in type-specimens.html. Display Barlow Condensed 800 (system fallback Arial Narrow/Impact/sans-serif), title constrained to container width with responsive size. Body Arial/Helvetica 1–1.65rem, reading measure 29–38ch. Numeric and instrument labels IBM Plex Mono, system monospace fallback; tabular numerals. No bundled font binaries; external Google Fonts CSS and open-source families. Intended custom font rendering not verified due to blocked network; fallback rendered in Chromium and heading was resized to keep it separate from the plate. 390 CSS px text spacing override and root 200% resize passed geometry after repair. Full type-specimen rendered comparison and contrast audit pending.
+Bricolage Grotesque for headings and interface; Spectral for introductory prose. System sans-serif and Georgia fallbacks. Font delivery and comparative rendered specimens remain untested. See type-specimens.html.

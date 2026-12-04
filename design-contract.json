@@ -1,426 +1,60 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Ninth Meridian / Long Exposure",
-    "audience": "Portfolio visitors assessing Lazarus Dev visual engineering",
-    "primaryTask": "Experience the change from short to long polar exposure and understand its cause",
-    "thesis": "A fictional observatory becomes an optical instrument rather than a destination or an illustrated journal; time is the interactive visual material."
+    "name": "Ninth Meridian",
+    "audience": "Portfolio visitors",
+    "primaryTask": "Understand a fictional designer's role and explore concept work",
+    "thesis": "Portrait-led identity with a sticky supporting index."
   },
   "facts": [
     {
       "id": "F1",
-      "claim": "User requested a portfolio showcase, not a commercial retreat; previous atlas rejected as below standard and generic.",
-      "source": "User brief and correction 2026-12-04",
+      "claim": "User requested a portfolio with open-license person photography",
+      "source": "User brief",
       "status": "verified"
     },
     {
       "id": "F2",
-      "claim": "Original concept concerns a fictional desert observatory and night sky.",
-      "source": "Ninth-Meridian-Standalone.html",
+      "claim": "Portrait source pages state CC0; the fictional designer is not the model",
+      "source": "ASSET_CREDITS.md",
       "status": "verified"
-    },
-    {
-      "id": "F3",
-      "claim": "No real observatory, commissioned photos, coordinates or credentials supplied.",
-      "source": "Brief and supplied standalone",
-      "status": "verified"
-    },
-    {
-      "id": "F4",
-      "claim": "The committed demonstration generates 720 deterministic star paths and models an approximate 15-degree rotation per hour from 360 degrees/24 hours; it is not a measured sky dataset.",
-      "source": "index.html: star-plate and set(value)",
-      "status": "verified"
-    }
-  ],
-  "concepts": [
-    {
-      "id": "A",
-      "name": "Polar exposure instrument",
-      "contentOrder": [
-        "Observation",
-        "Exposure comparison",
-        "Concept note"
-      ],
-      "readingGrammar": "Condensed two-line name, numerical instrument controls, contrasting editorial panels",
-      "media": "One original polar star field; reproducible orbital paths",
-      "interaction": "Native scroll changes exposure; manual duration control",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F4"
-      ],
-      "tradeoff": "Model is explicitly illustrative; not a live sky map"
-    },
-    {
-      "id": "B",
-      "name": "Black-and-white darkroom",
-      "contentOrder": [
-        "Negative",
-        "Development",
-        "Print",
-        "Credits"
-      ],
-      "readingGrammar": "Photographic print captions, continuous serif reading",
-      "media": "Grayscale simulated photographic plates",
-      "interaction": "Expose photographic negative",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F4"
-      ],
-      "tradeoff": "Would repeat photo-gallery structure and imply actual photographic negatives"
-    },
-    {
-      "id": "C",
-      "name": "Meridian transit log",
-      "contentOrder": [
-        "Zenith",
-        "Transit",
-        "Time reference",
-        "Method"
-      ],
-      "readingGrammar": "Time-first aligned data with small technical labels",
-      "media": "Transit instrument diagram",
-      "interaction": "Time index",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F4"
-      ],
-      "tradeoff": "No genuine transit records or coordinates supplied"
-    },
-    {
-      "id": "D",
-      "name": "Architectural observatory cutaway",
-      "contentOrder": [
-        "Exterior",
-        "Optical path",
-        "Dome",
-        "Concept"
-      ],
-      "readingGrammar": "Annotated sectional reading and large cutaway",
-      "media": "Procedural observatory architecture",
-      "interaction": "Spatial zoom",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F4"
-      ],
-      "tradeoff": "Lacks authentic architectural drawings"
-    },
-    {
-      "id": "E",
-      "name": "Night radio",
-      "contentOrder": [
-        "Signal",
-        "Waveform",
-        "Listening notes"
-      ],
-      "readingGrammar": "Sparse instrument readouts with a listening-first composition",
-      "media": "Signal traces and spectra",
-      "interaction": "Scrub signal",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F4"
-      ],
-      "tradeoff": "No audio evidence; sound would distract from visual task"
-    },
-    {
-      "id": "F",
-      "name": "Celestial atlas archive",
-      "contentOrder": [
-        "Index",
-        "Sky plates",
-        "Interpretation"
-      ],
-      "readingGrammar": "Editorial masthead and static annotations",
-      "media": "Illustrated sky plates",
-      "interaction": "Chapter exchange",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F4"
-      ],
-      "tradeoff": "Previous atlas direction rejected by user; not a new structural solution"
-    },
-    {
-      "id": "G",
-      "name": "Single optical poster",
-      "contentOrder": [
-        "Title",
-        "Instrument image",
-        "Colophon"
-      ],
-      "readingGrammar": "Compressed poster, minimal text and dominant artwork",
-      "media": "One static polar illustration",
-      "interaction": "None",
-      "evidenceIds": [
-        "F1",
-        "F2",
-        "F4"
-      ],
-      "tradeoff": "Strong poster but no meaningful scrolling or direct control"
     }
   ],
   "selection": {
-    "conceptId": "A",
-    "reason": "Replaces rejected journal with an interactive time-based visual instrument; the portfolio artifact itself is the evidence."
+    "conceptId": "portrait-led",
+    "reason": "Personal identity and selected work replace the rejected observatory metaphor."
   },
   "signature": {
-    "description": "One star field, 720 original SVG arc paths, with arc length, duration and angle synchronised by a single exposure value.",
+    "description": "Sticky identity rail with active section tracking",
     "evidenceIds": [
-      "F1",
-      "F2",
-      "F4"
+      "F1"
     ],
-    "benefit": "Visitors see the change rather than reading a generic service narrative.",
-    "fallback": "Static 60-minute illustration and three explicitly labelled comparison plates; manual slider without scroll pin on smaller screens."
-  },
-  "decisions": [
-    {
-      "description": "Reject all prior atlas landscapes, cream, dusty rose and aubergine; use dark chlorophyll, ice blue and chartreuse as three full-width colour fields.",
-      "evidenceIds": [
-        "F1",
-        "F2"
-      ],
-      "tradeoff": "Bold optical identity rather than hotel/editorial aesthetic."
-    },
-    {
-      "description": "Make a reproducible optical model rather than relying on stock imagery; start with 40 minutes on desktop so the first screen shows the phenomenon.",
-      "evidenceIds": [
-        "F1",
-        "F4"
-      ],
-      "tradeoff": "Fictional star field must be clearly labelled."
-    },
-    {
-      "description": "One native scroll-linked exposure mechanism; direct manual control and explicit follow-scroll restoration.",
-      "evidenceIds": [
-        "F1",
-        "F4"
-      ],
-      "tradeoff": "Mobile unpins and allows direct control; no scroll hijacking."
-    }
-  ],
-  "avoid": [
-    "prior field journal",
-    "decorative mountain silhouettes",
-    "cream and terracotta defaults",
-    "fake astronomical telemetry",
-    "unnecessary animation",
-    "service cards",
-    "fabricated hospitality claims"
-  ],
-  "comparison": {
-    "projects": [
-      "Previous Ninth Meridian field journal (b9d145ed)",
-      "LAZARUS_Halfmile"
-    ],
-    "note": "Previous journal changed art as chapters crossed viewport; this design modifies geometry continuously and shares one numeric state with controls. Halfmile uses sequential photography; this uses a generated optical instrument and reproducible comparison."
+    "benefit": "Keeps identity and navigation visible",
+    "fallback": "Normal-flow mobile layout and native anchors"
   },
   "typography": {
-    "spec": "TYPE_SPEC.md",
-    "contentSource": "index.html observation and exposure copy",
-    "specimens": [
-      {
-        "id": "A",
-        "path": "type-specimens.html",
-        "content": "Ninth Meridian. The night moves. Stay long enough and you can see it. An hour has a shape. 240 minutes. 60° rotation."
-      },
-      {
-        "id": "B",
-        "path": "type-specimens.html",
-        "content": "Ninth Meridian. The night moves. Stay long enough and you can see it. An hour has a shape. 240 minutes. 60° rotation."
-      },
-      {
-        "id": "C",
-        "path": "type-specimens.html",
-        "content": "Ninth Meridian. The night moves. Stay long enough and you can see it. An hour has a shape. 240 minutes. 60° rotation."
-      }
-    ],
-    "chosenId": "B",
-    "reason": "Condensed name plus legible body and a distinct monospaced numerical readout supports both poster hierarchy and instrument use. Fallback rendered and adjusted for text bounds.",
-    "fontRights": "Barlow Condensed and IBM Plex Mono requested via Google Fonts CSS; both open-source families, no font binaries shipped. Hosted delivery was blocked in the local QA environment; intended webfont loading still needs verification.",
-    "fallback": "Arial Narrow/Impact/sans-serif; ui-monospace/Consolas/monospace"
+    "spec": "TYPE_SPEC.md"
   },
   "voice": {
-    "spec": "TONE_OF_VOICE.md",
-    "language": "en",
-    "tone": "editorial-intellectual",
-    "audience": "Portfolio visitors",
-    "pronouns": "Neutral observation and direct instruction to the reader; no fake first-person client quotations",
-    "rationale": "Short specific descriptions of the experiment and exposure, not sales slogans.",
-    "source": "User portfolio brief and original fictional observatory",
-    "evidenceIds": [
-      "F1",
-      "F2",
-      "F4"
-    ],
-    "preferred": [
-      "exposure",
-      "arc",
-      "rotation",
-      "field",
-      "imagined"
-    ],
-    "avoid": [
-      "luxury escape",
-      "transformative",
-      "real-time telemetry",
-      "book a stay"
-    ],
-    "samples": [
-      {
-        "role": "opening",
-        "text": "The night moves. Stay long enough and you can see it."
-      },
-      {
-        "role": "evidence",
-        "text": "In this simplified polar model, an hour draws about fifteen degrees of an arc."
-      },
-      {
-        "role": "action",
-        "text": "See the exposure study"
-      }
-    ],
-    "approval": "editorial-draft"
+    "spec": "TONE_OF_VOICE.md"
   },
   "mobile": {
-    "spec": "MOBILE_VISUAL_QA.md",
-    "readingOrder": "Header, name and lede, full optical illustration, direct exposure control, explanatory copy and skip link, three comparison views, concept and footer",
-    "illustrationPolicy": "Full circular view with no clipping; no text overlays. Normal flow at narrow widths and short heights.",
-    "motionFallback": "Manual range without pinned scroll on narrow, short or reduced-motion conditions; JS-off shows all static views.",
-    "riskAreas": [
-      "Long name in fallback fonts",
-      "Viewport height of sticky plate",
-      "Small-screen control labels",
-      "200% enlargement of closing heading",
-      "Visual and DOM order of skip link"
-    ],
-    "sections": [
-      "observation",
-      "exposures",
-      "about"
-    ]
+    "spec": "MOBILE_VISUAL_QA.md"
   },
   "qa": {
-    "commit": "b811549612c2bead0729931a320b4ddc17b3ba59",
-    "environment": "Chromium 144.0.7559.96, Linux headless, locally reconstructed exact GitHub HTML (FNV-1a 0bc59a13); Google Fonts blocked to exercise fallback. Source rendering used Playwright set_content. Screenshots captured in QA environment, not committed into this repository.",
-    "screenshots": [],
-    "mobileInspections": [],
+    "environment": "Source-only; visual review pending",
     "checks": [
       {
-        "id": "reflow-320",
-        "status": "pass",
-        "notes": "320 CSS px normal viewport: scrollWidth 320; no horizontal document overflow."
+        "id": "js-syntax",
+        "status": "pass"
       },
       {
-        "id": "text-resize-200",
-        "status": "pass",
-        "notes": "390 CSS px root font size 200%; after fix document width 390, no overflow on tested headings and controls. Not browser zoom equivalence."
-      },
-      {
-        "id": "text-spacing",
-        "status": "pass",
-        "notes": "390 CSS px, required line/letter/word/paragraph overrides; no horizontal overflow in tested geometry."
-      },
-      {
-        "id": "font-fallback",
-        "status": "pass",
-        "notes": "Fallback visually inspected in Chromium; title no longer collides with instrument."
-      },
-      {
-        "id": "core-actions",
-        "status": "pass",
-        "notes": "Scroll forward, reverse, slider to 240, follow-scroll resync; mobile range and keyboard Home/End update duration and angle."
-      },
-      {
-        "id": "keyboard",
-        "status": "pass",
-        "notes": "Home/End tested on mobile range at 320 and 390; full traversal not verified."
-      },
-      {
-        "id": "reduced-motion",
-        "status": "pass",
-        "notes": "Desktop reduced motion has no pinned stage and defaults to 60 minutes."
-      },
-      {
-        "id": "mobile-navigation-fit",
-        "status": "pass",
-        "notes": "Navigation visible at 320 and 390 with no document overflow."
-      },
-      {
-        "id": "mobile-visual-overlap",
-        "status": "pass",
-        "notes": "390 full-page review; title and optical plate separate. 320 screenshots captured; full independent review not yet complete."
-      },
-      {
-        "id": "touch",
-        "status": "not-tested",
-        "notes": "Native slider implemented; physical touch device not tested."
-      },
-      {
-        "id": "contrast",
-        "status": "not-tested",
-        "notes": "Formal contrast calculations not run."
-      },
-      {
-        "id": "focus",
-        "status": "not-tested",
-        "notes": "Full sequential focus review pending."
-      },
-      {
-        "id": "content-stress",
-        "status": "not-tested",
-        "notes": "Longer translated content not supplied."
-      },
-      {
-        "id": "loading-empty-error",
-        "status": "not-tested",
-        "notes": "Fonts blocked and JS off checked; other network states not measured."
-      },
-      {
-        "id": "mobile-motion-stability",
-        "status": "not-tested",
-        "notes": "No real Safari device testing."
-      },
-      {
-        "id": "voice-claims",
-        "status": "pass",
-        "notes": "All claims about generated star field and fiction explicitly disclosed."
-      }
-    ],
-    "reviews": [
-      {
-        "id": "identity-swap",
-        "status": "not-tested",
-        "notes": "Independent perception review unavailable."
-      },
-      {
-        "id": "structural-skeleton",
-        "status": "pass",
-        "notes": "Not a journal or booking site: optical observation, exposure comparison, concept note."
-      },
-      {
-        "id": "decision-rationale",
-        "status": "pass",
-        "notes": "Documented source-to-design rationale."
-      },
-      {
-        "id": "voice-consistency",
-        "status": "pass",
-        "notes": "Observation vocabulary and explicit fictional model throughout."
-      },
-      {
-        "id": "mobile-art-direction",
-        "status": "pass",
-        "notes": "390 full-page screenshot inspected; art is before detailed controls and copy."
+        "id": "anchors",
+        "status": "pass"
       }
     ],
     "independentReview": {
-      "status": "not-tested",
-      "notes": "No independent review. Release gate is not claimed complete."
+      "status": "not-tested"
     }
   }
 }

@@ -1,3 +1,3 @@
 # Voice
 
-English observational editorial. Short direct statements describe the passage of time in a fictional visual model. Opening: The night moves. Stay long enough and you can see it. Evidence: In this simplified polar model, an hour draws about fifteen degrees of an arc. Action: See the exposure study. No fabricated quotations, location, endorsements, real star catalogue, business or booking claims. Editorial proposal.
+English, concise personal portfolio. Identify the fictional role immediately; use specific project descriptions rather than hype. Clearly distinguish the model and photographer from the fictional designer. No fake client metrics, credentials, or contact information.

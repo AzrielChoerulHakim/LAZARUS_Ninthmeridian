@@ -1,9 +1,3 @@
-# Browser QA
+# QA
 
-Source commit: b811549612c2bead0729931a320b4ddc17b3ba59. FNV-1a checksum 0bc59a13 of exact reconstructed index.html, verified against the GitHub source. Chromium 144.0.7559.96, Linux headless; Playwright set_content. Custom font network requests blocked, therefore tests use installed fallback fonts. Direct raw GitHub navigation unavailable in QA environment. Screenshots were captured locally, not embedded in this repository.
-
-Viewports: 1440x900, 1024x768, 768x850, 640x800, 390x844, 320x650, 844x390. All had document scrollWidth equal to viewport width after title and layout revision. Desktop initial and midpoint reviewed. 390 full-page visual inspection: complete optical plate, separate controls, three comparison plates and closing; 320 full-page capture. Mobile title and instrument now appear together without overlap. Large text overflow found in exposure/closing sections at 390px and root 200%; fixed and retested with width 390. Spacing override also had no horizontal overflow.
-
-Functional: desktop scroll midpoint 137, manual 240 = 60°, follow-scroll restored 137, reverse returned 40; mobile range reached 240 and 0 via keyboard End/Home at 320/390. Reduced-motion desktop unpinned, 60-minute default. No JS: static description and plates visible, controls hidden. No browser JS exceptions in viewport sweep.
-
-Limitations: no Safari/real touch hardware, live deployment, hosted font verification, independent perception review, full WCAG contrast and focus audit or Design OS formal release gate. Screenshots are local QA evidence, not asserted repository proof. 200% root resize is not the same as all browser zoom modes. No claim of full release compliance.
+Source-only verification: JavaScript parsed, HTML anchor targets and unique IDs checked. Responsive CSS stacks identity and content at narrow widths; desktop rail has height-limited overflow; reduced-motion preference disables smooth scrolling. External image/font loading, desktop/mobile browser rendering, Safari, physical devices and Design OS release gates have not been verified for this version. Previous observatory tests do not apply.

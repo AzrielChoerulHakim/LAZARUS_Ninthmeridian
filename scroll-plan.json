@@ -2,62 +2,20 @@
   "schemaVersion": 1,
   "project": {
     "name": "Ninth Meridian",
-    "audience": "Portfolio visitors",
     "readerJobs": [
-      "interpret-data",
-      "understand-process",
-      "compare-artifacts"
-    ],
-    "constraints": "Fictional model, no live astronomy, native scroll and manual controls; no external animation library",
-    "baseline": "semantic-document"
+      "navigate",
+      "understand-profile"
+    ]
   },
-  "evidence": [
-    {
-      "id": "F4",
-      "tag": "verified-data",
-      "source": "index.html deterministic geometric model: approximate angular movement = duration/4; verified implementation formula only, NOT observational data. Adapted from data-linked-scrub."
-    }
-  ],
   "selections": [
     {
-      "systemId": "data-linked-scrub",
+      "systemId": "sticky-supporting-rail",
       "role": "dominant",
-      "evidenceIds": [
-        "F4"
-      ],
-      "reason": "One explicit time value drives real generated SVG path lengths, duration readout and angle. Adaptation for a labelled illustrative model, not a measured dataset.",
-      "fallback": "Static 60-minute view, 15/90/240 minute comparison plates; manual range on mobile/reduced motion."
-    }
-  ],
-  "rejected": [
-    {
-      "systemId": "sticky-evidence-exchange",
-      "reason": "Prior journal chapter swap rejected by user"
-    },
-    {
-      "systemId": "object-sequence-scrub",
-      "reason": "No video or captured object sequence; continuous geometric model is more precise"
+      "reason": "Persistent identity and section index",
+      "fallback": "Native anchor links and static normal flow"
     }
   ],
   "qa": {
-    "reviewedCommit": "b811549612c2bead0729931a320b4ddc17b3ba59",
-    "environment": "Chromium 144 fallback fonts; local HTML matched commit",
-    "checks": [
-      {
-        "id": "state-sync",
-        "status": "pass",
-        "notes": "137 minutes at mid-scroll, 240 manual = 60 degrees, follow restored 137, reverse 40"
-      },
-      {
-        "id": "unit-labels",
-        "status": "pass",
-        "notes": "Minutes and degrees visible"
-      },
-      {
-        "id": "data-authenticity",
-        "status": "not-tested",
-        "notes": "No observed dataset; this is explicitly a simplified model"
-      }
-    ]
+    "environment": "Source-only; browser verification pending"
   }
 }
