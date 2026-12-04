@@ -1,7 +1,7 @@
-# Ninth Meridian
+# Ninth Meridian — The night moves
 
-A fictional desert observatory, reimagined as an illustrated field journal for the Lazarus Dev portfolio. Dusk, night and dawn are original procedural vector artworks, not photographs or a real celestial map. No booking, pricing or invented credentials.
+Rebuilt from zero after rejection of the illustrated atlas. A fictional long-exposure optical instrument with 720 generated star paths, a native scroll-linked 40–240 minute demonstration and a manual 0–240 minute range. Three static comparison views; no booking or commercial claims. The 15-degree/hour approximation is a model, not observational astronomy.
 
-Open `index.html` in any modern browser or host the repository root with a static host. No build, API, package installation or external runtime assets required. The desktop scroll experience uses a sticky plate and requestAnimationFrame; mobile, short-height, no-JS and reduced-motion views retain each illustration in the document flow.
+Open index.html or host the root with a static host. No build or animation dependencies. Google Fonts requested, with system fallback. See DESIGN_DECISIONS.md and MOBILE_VISUAL_QA.md for the source-bound review; full Design OS release gate and real device tests remain pending.
 
-Design OS records: `design-contract.json`, `DESIGN_DECISIONS.md`, `TYPE_SPEC.md`, `TONE_OF_VOICE.md`, `scroll-plan.json`, `MOBILE_VISUAL_QA.md`. Browser release QA remains unverified; source commit is not a visual approval.
+Reviewed source commit: b811549612c2bead0729931a320b4ddc17b3ba59.

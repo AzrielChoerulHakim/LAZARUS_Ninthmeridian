@@ -1,3 +1,3 @@
 # Voice
 
-Editorial proposal in English; restrained observation grounded in illustrated details. Neutral third person, no fake quotations or first-person credentials. Describe land and light rather than promising transformation. Opening: The hours of darkness. Evidence: Three studies of a single night at an imaginary observatory, from the last light to the first. Action: The journal. Explicit concept disclosure; no claims of real astronomy, accommodation, authorship biography or client endorsement.
+English observational editorial. Short direct statements describe the passage of time in a fictional visual model. Opening: The night moves. Stay long enough and you can see it. Evidence: In this simplified polar model, an hour draws about fifteen degrees of an arc. Action: See the exposure study. No fabricated quotations, location, endorsements, real star catalogue, business or booking claims. Editorial proposal.

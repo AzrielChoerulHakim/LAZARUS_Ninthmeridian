@@ -1,7 +1,9 @@
-# Mobile visual integrity
+# Browser QA
 
-Plan: masthead wraps; index becomes single column, then native chapter links. Art remains full 8:5 in each chapter at <=959px, short-height screens and reduced motion. Captions outside the art; no overlay. Desktop uses max-height on the sticky gallery plate. Static artwork and text are present even without JavaScript.
+Source commit: b811549612c2bead0729931a320b4ddc17b3ba59. FNV-1a checksum 0bc59a13 of exact reconstructed index.html, verified against the GitHub source. Chromium 144.0.7559.96, Linux headless; Playwright set_content. Custom font network requests blocked, therefore tests use installed fallback fonts. Direct raw GitHub navigation unavailable in QA environment. Screenshots were captured locally, not embedded in this repository.
 
-Source inspection: all three article IDs, anchor targets, SVG symbols and complete HTML verified from GitHub; no third-party runtime assets. Browser screenshots, touch, keyboard, text zoom, spacing, contrast, fallback and scroll reversal not tested in this environment (container cannot resolve GitHub). No visual QA pass is asserted.
+Viewports: 1440x900, 1024x768, 768x850, 640x800, 390x844, 320x650, 844x390. All had document scrollWidth equal to viewport width after title and layout revision. Desktop initial and midpoint reviewed. 390 full-page visual inspection: complete optical plate, separate controls, three comparison plates and closing; 320 full-page capture. Mobile title and instrument now appear together without overlap. Large text overflow found in exposure/closing sections at 390px and root 200%; fixed and retested with width 390. Spacing override also had no horizontal overflow.
 
-Required next review: 320, 390, 640, 768, 1024, 1440 CSS px; short landscape; every chapter in both directions; reduced motion, JS disabled, keyboard, 200% text sizing, 320px reflow, text-spacing override. Run Design OS gates against checked-out commit after capturing screenshots.
+Functional: desktop scroll midpoint 137, manual 240 = 60°, follow-scroll restored 137, reverse returned 40; mobile range reached 240 and 0 via keyboard End/Home at 320/390. Reduced-motion desktop unpinned, 60-minute default. No JS: static description and plates visible, controls hidden. No browser JS exceptions in viewport sweep.
+
+Limitations: no Safari/real touch hardware, live deployment, hosted font verification, independent perception review, full WCAG contrast and focus audit or Design OS formal release gate. Screenshots are local QA evidence, not asserted repository proof. 200% root resize is not the same as all browser zoom modes. No claim of full release compliance.
