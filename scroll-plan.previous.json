@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Ninth Meridian",
+    "readerJobs": [
+      "navigate",
+      "understand-profile"
+    ]
+  },
+  "selections": [
+    {
+      "systemId": "sticky-supporting-rail",
+      "role": "dominant",
+      "reason": "Persistent identity and section index",
+      "fallback": "Native anchor links and static normal flow"
+    }
+  ],
+  "qa": {
+    "environment": "Source-only; browser verification pending"
+  }
+}

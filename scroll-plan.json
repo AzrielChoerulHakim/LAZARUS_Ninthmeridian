@@ -1,21 +1,59 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Ninth Meridian",
+    "name": "Ninth Meridian demo",
+    "audience": "Visitors exploring a fictional creative portfolio demonstration",
     "readerJobs": [
-      "navigate",
-      "understand-profile"
-    ]
+      "tell-photo-story",
+      "compare-artifacts"
+    ],
+    "constraints": "Preserve original interaction, native semantic document flow and transparent source credits.",
+    "baseline": "semantic-document"
   },
   "selections": [
     {
-      "systemId": "sticky-supporting-rail",
-      "role": "dominant",
-      "reason": "Persistent identity and section index",
-      "fallback": "Native anchor links and static normal flow"
+      "systemId": "aperture-mask-reveal",
+      "evidenceIds": [
+        "source-current"
+      ],
+      "why": "Aperture sequence demonstrates how framing changes a photographic study.",
+      "readerBenefit": "Visitors see the effect of image framing while retaining the photograph and source credit.",
+      "implementation": "Existing update function derives cover, frame and iris progress; CSS clip paths reveal images.",
+      "stateSource": "Scroll progress from cover-track, frame-track and iris-track bounding rectangles.",
+      "sourceBasis": "authorized-implementation-inspected",
+      "sourceDescription": "Existing demo index.html source, CSS and JavaScript inspected; no newly borrowed code.",
+      "rejectionConsidered": "No horizontal gallery or scroll lock; the source images and credit stay meaningful.",
+      "nonTransferable": [
+        "Original third-party brand and typography",
+        "Original third-party artwork and exact spatial composition"
+      ],
+      "fallback": {
+        "noJs": "Normal document flow shows the default photograph, caption and static framing.",
+        "reducedMotion": "Reduced motion removes continuous transforms and iris masking; frame buttons remain.",
+        "mobile": "Native scroll; existing pin logic checks viewport height and stage fit."
+      }
     }
   ],
   "qa": {
-    "environment": "Source-only; browser verification pending"
-  }
+    "reviewedCommit": "",
+    "environment": "Pending current visual QA; historical evidence not asserted",
+    "checks": []
+  },
+  "evidence": [
+    {
+      "id": "source-current",
+      "claim": "Existing licensed photographic studies with frame and iris transitions in index.html",
+      "source": "index.html, existing implementation at pinned baseline",
+      "status": "verified",
+      "tags": [
+        "licensed-media"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "systemId": "horizontal-editorial-gallery",
+      "reason": "No horizontal gallery or scroll lock; the source images and credit stay meaningful."
+    }
+  ]
 }
